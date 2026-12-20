@@ -14,17 +14,17 @@
     "publisher": "文化庁",
     "url": "https://kunishitei.bunka.go.jp/",
     "terms_url": "https://kunishitei.bunka.go.jp/top/policy",
-    "accessed_date": "2026-11-23",
-    "attribution": "出典：「国指定文化財等データベース」（文化庁）\n（https://kunishitei.bunka.go.jp/）（2026年11月23日に利用）\n上記を加工して作成"
+    "accessed_date": "2026-12-21",
+    "attribution": "出典：「国指定文化財等データベース」（文化庁）\n（https://kunishitei.bunka.go.jp/）（2026年12月21日に利用）\n上記を加工して作成"
   },
   "generator": {
     "name": "heritage-crawler",
     "version": "0.1.0"
   },
   "counts": {
-    "records": 14,
-    "files": 5,
-    "with_coordinates": 9
+    "records": 16,
+    "files": 6,
+    "with_coordinates": 10
   },
   "labels": {
     "ledger_id": "台帳ID",
@@ -57,47 +57,48 @@
     "has_photo": "写真の有無"
   },
   "fields": {
-    "ledger_id": 14,
-    "managed_id": 14,
-    "category_code": 14,
-    "category_name": 14,
-    "url": 14,
-    "name": 14,
-    "name_kana": 12,
-    "quantity": 14,
-    "types": 14,
-    "country": 14,
-    "author": 8,
-    "period": 14,
-    "western_year": 12,
-    "dimensions": 12,
+    "ledger_id": 16,
+    "managed_id": 16,
+    "category_code": 16,
+    "category_name": 16,
+    "url": 16,
+    "name": 16,
+    "name_kana": 14,
+    "quantity": 16,
+    "types": 16,
+    "country": 16,
+    "author": 9,
+    "period": 16,
+    "western_year": 14,
+    "dimensions": 14,
     "notes": 1,
-    "designation_kind": 14,
-    "designation_number": 14,
-    "designated_date": 1,
-    "prefecture": 14,
-    "address": 14,
-    "latitude": 9,
-    "longitude": 9,
-    "exhibition_facility": 14,
+    "designation_kind": 16,
+    "designation_number": 16,
+    "designated_date": 3,
+    "prefecture": 16,
+    "address": 16,
+    "latitude": 10,
+    "longitude": 10,
+    "exhibition_facility": 16,
     "owner": 1,
     "description": 1,
-    "detailed_description": 12,
-    "has_attachment": 14,
-    "has_photo": 14
+    "detailed_description": 13,
+    "has_attachment": 16,
+    "has_photo": 16
   },
   "facets": {
     "types": {
-      "絵画": 10,
+      "絵画": 12,
       "文字資料": 2,
       "歴史資料": 1,
       "複合資料": 1
     },
     "period": {
+      "室町時代": 2,
       "1854年―1857年頃": 1,
       "1858年": 1,
       "1860年": 1,
-      "室町時代": 1,
+      "天保３年": 1,
       "室町時代～昭和時代": 1,
       "平安時代": 1,
       "文政12年": 1,
@@ -110,14 +111,15 @@
       "７世紀～１９世紀": 1
     },
     "prefecture": {
-      "東京都": 7,
+      "東京都": 8,
       "埼玉県": 3,
       "福岡県": 2,
       "千葉県": 1,
+      "大分県": 1,
       "岐阜県": 1
     },
     "designation_kind": {
-      "登録": 14
+      "登録": 16
     }
   },
   "files": [
@@ -137,7 +139,7 @@
       "path": "data/13_tokyo.jsonl",
       "area_code": "13",
       "area_name": "東京都",
-      "records": 7
+      "records": 8
     },
     {
       "path": "data/21_gifu.jsonl",
@@ -150,6 +152,12 @@
       "area_code": "40",
       "area_name": "福岡県",
       "records": 2
+    },
+    {
+      "path": "data/44_oita.jsonl",
+      "area_code": "44",
+      "area_name": "大分県",
+      "records": 1
     }
   ]
 }
